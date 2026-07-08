@@ -1,0 +1,87 @@
+canonical_identifier: bkk:krp/KR6t0392/v1
+canonical_location: https://kanripo.org/bkk/KR6t0392/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0392_001.yaml, hash: 'sha256:2fb35504055d37f933374148ddda58cc16a8ea122ac7a55432ce7d04bb9037e1'}
+  - {seq: 2, filename: KR6t0392_002.yaml, hash: 'sha256:d234c8ff2f83809b6fc0618733f466acd736d5a62f8543ae10553bcb8ec5f95a'}
+  - {seq: 3, filename: KR6t0392_003.yaml, hash: 'sha256:bfaafb420e614c1f513eb2e29afacb610ad60bc9a96f8dc5ded7706cbe42b772'}
+  - {seq: 4, filename: KR6t0392_004.yaml, hash: 'sha256:c68929fb600c298626a94e033bd6b5b8d32d829d494581440afde3326c214ea8'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0392_001.markers.yaml, hash: 'sha256:5ce3639767768262fd1d605d98c1de1c3fdea9da541b5d87525062a854f18df9'}
+  - {seq: 2, role: markers, filename: assets/KR6t0392_002.markers.yaml, hash: 'sha256:4000e8db20491ae8dcf6bfb7c02ea4f36203333a4482a4b95a757f537be20805'}
+  - {seq: 3, role: markers, filename: assets/KR6t0392_003.markers.yaml, hash: 'sha256:3698418bc96e617b0b725e654446b450a332da61a1891a2af11da4e82a8fbaef'}
+  - {seq: 4, role: markers, filename: assets/KR6t0392_004.markers.yaml, hash: 'sha256:9d0187b49c1acbbeb598a7fe1ba501637fbdb4f80bb36b807cf44e1d5f8e7877'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 581
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 12850
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11065
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11971
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6t0392_T_004-0024a24.h.4
+    span:
+    - body
+    - 0
+    - 11971
+  label: 器朴論卷下
+  type: section
+  level: 2
+metadata:
+  title: 器朴論
+  identifiers:
+    krp: KR6t0392
+    canon: T
+    vol: '84'
+    'no': '2681'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0392.xml
+  edition:
+    short: bkk
+hash: sha256:b107b4d46865eca9d3e093526ade3742087ff232c95fdc63cda993044ae2f88e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
